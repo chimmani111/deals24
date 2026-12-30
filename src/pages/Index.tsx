@@ -59,10 +59,10 @@ const StayUpdatedFallback = () => (
       <div className="rounded-3xl p-12 shadow-lg">
         <Skeleton className="mx-auto mb-4 w-fit text-2xl font-semibold"><span className="invisible">Stay Updated</span></Skeleton>
         <Skeleton className="mx-auto mb-8 w-fit">
-          <span className="invisible">Join our Telegram channel to get instant notifications about the best deals.</span>
+          <span className="invisible">Join our WhatsApp channel to get instant notifications about the best deals.</span>
         </Skeleton>
         <Skeleton className="inline-flex h-11 items-center px-8 text-sm font-medium rounded-full">
-          <span className="invisible">Join Telegram Channel</span>
+          <span className="invisible">Join WhatsApp Channel</span>
         </Skeleton>
       </div>
     </div>
